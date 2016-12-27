@@ -72,5 +72,26 @@ public static void main(String[] args) {
 
 
 
+# PHP
 
+## cURL
+```php
+$USER_AGENT = "MyUserAgent";// Change this!
+$REQUEST_URL = "https://api.spiget.org/v2/resources/12345";
+
+$ch = curl_init($REQUEST_URL);
+curl_setopt($ch, CURLOPT_USERAGENT, $USER_AGENT); // Set User-Agent
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
+$result = curl_exec($ch);
+$code = curl_getinfo($ch)["http_code"];
+if ($code !== 200) {
+    // TODO: handle error code
+}
+curl_close($ch);
+
+$data = json_decode($result, true);
+// TODO: process data
+print_r($data);
+```
+([full code](https://gist.github.com/20d9592463fabb11dba520504c4d809b))
 
