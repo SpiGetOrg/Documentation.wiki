@@ -1,6 +1,10 @@
 This is a collection of code snippets on how to make requests to the Spiget API. 
 Please note that all of these send **custom User-Agent headers**, as it is recommended in the API documentation.  
 
+**Quick links**
+* [Java](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#java)
+* [PHP](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#php)
+
 
 # Java
 
