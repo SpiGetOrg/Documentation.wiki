@@ -95,3 +95,25 @@ print_r($data);
 ```
 ([full code](https://gist.github.com/20d9592463fabb11dba520504c4d809b))
 
+
+## file_get_contents
+by [@BaeFell](https://github.com/nfell2009)
+
+```php
+<?php
+$USERAGENT   = "Please change this!";
+$REQUEST_URL = "https://api.spiget.org/v2/resources/12345";
+ 
+$options     = array('http' => array('user_agent' => $USERAGENT));
+$context     = stream_context_create($options);
+$response    = @file_get_contents($REQUEST_URL, false, $context);
+ 
+if(!isset($response) || is_null($response)) {
+  // error handling
+}
+ 
+$data = json_decode($response, true);
+// TODO: process data
+print_r($data);
+``` 
+([full code](http://pastebin.com/8qJPPWEj))
