@@ -3,11 +3,11 @@ Please note that all of these send **custom User-Agent headers**, as it is recom
 
 **Quick links**
 * [Java](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#java)
-  [Gson](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#gson-recommended)
-  [JSON API](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#json-api)
+  * [Gson](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#gson-recommended)
+  * [JSON API](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#json-api)
 * [PHP](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#php)
-  [cURL](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#curl)
-  [file_get_contents](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#file_get_contents)
+  * [cURL](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#curl)
+  * [file_get_contents](https://github.com/SpiGetOrg/Documentation/wiki/Request-Code-Examples#file_get_contents)
 
 
 # Java
